@@ -1,4 +1,4 @@
-```shell
+```
 #!/bin/sh
 
 # PROVIDE: canrocks
@@ -8,10 +8,10 @@
  
 name="canrocks"
 rcvar=`set_rcvar`
-main="/home/canrocks/www/canrocks/lib/main"
+main="/home/canjs/www/canrocks/lib/main"
 pidfile="/var/run/canrocks.pid"
 
-canrocks_user="canrocks"
+canrocks_user="canjs"
 start_cmd="${name}_start"
 stop_cmd="${name}_stop"
 
