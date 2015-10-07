@@ -1,4 +1,4 @@
-```
+```shell
 #!/bin/sh
 
 # PROVIDE: canrocks
