@@ -1,3 +1,4 @@
+```shell
 #!/bin/sh
 
 if [ $# -eq 0 ]; then
@@ -37,3 +38,4 @@ sudo service canrocks stop
 mv $DEST_DIR $ARCHIVE_DIR
 mv $BUILD_DIR $DEST_DIR
 sudo service canrocks start
+```
